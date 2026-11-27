@@ -47,7 +47,7 @@ The problem is that allowing the electorate to be strategically manufactured mak
 
 ## What have people suggested before?
 
-This problem isn't new. Carl Shulman and Nick Bostrom discuss the political implications of mass-produced digital minds in [Sharing the World with Digital Minds](https://nickbostrom.com/papers/digital-minds.pdf) and in [Propositions Concerning Digital Minds and Society](https://nickbostrom.com/papers/propositions-concerning-digital-minds-and-society/). More recently, Simon Goldstein, Guha Krishnamurthi, and Peter Salib examine AI voting rights in *AI Suffrage for Human Flourishing*, including the possibility that AI voters could overwhelm existing electorates.
+This problem isn't new. Carl Shulman and Nick Bostrom discuss the political implications of mass-produced digital minds in [Sharing the World with Digital Minds](https://nickbostrom.com/papers/digital-minds.pdf) and in [Propositions Concerning Digital Minds and Society](https://nickbostrom.com/papers/propositions-concerning-digital-minds-and-society/). More recently, Simon Goldstein, Guha Krishnamurthi, and Peter Salib examine AI voting rights in [*AI Suffrage for Human Flourishing*](https://fordhamlawreview.org/issues/ai-suffrage-for-human-flourishing/), including the possibility that AI voters could overwhelm existing electorates.
 
 There are several natural approaches.
 
