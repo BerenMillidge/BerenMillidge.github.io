@@ -55,6 +55,7 @@ This provides an expanded and much more detailed sequence of my thinking on alig
 4. [Orthogonality Is Expensive]({% post_url 2023-03-19-Orthogonality-is-expensive %})
 5. [Preference Aggregation as Bayesian Inference]({% post_url 2023-07-13-Preference-Aggregation-as-Bayesian-Inference %})
 6. [Understanding Functional Decision Theory as Program Search]({% post_url 2026-06-30-Understanding-Functional-Decision-Theory-as-Program-Search %})
+7. [Do We Really Need Different Decision Theories?]({% post_url 2026-11-30-Do-We-Really-Need-Different-Decision-Theories %})
 
 
 ### The Computational Architecture of Values
@@ -211,6 +212,7 @@ How does the physical and causal geometry of spacetime ultimately shape and cons
 1. [The Ultimate Limits of Alignment Determine the Shape of the Long Term Future]({% post_url 2022-08-16-Ultimate-limits-alignment %})
 2. [Space Warfare Seems Mostly Defense Dominant]({% post_url 2025-11-22-Space-Warfare-Seems-Mostly-Defense-Dominant %})
 3. [Preliminary Notes on Colonizing the Universe]({% post_url 2026-06-28-Preliminary-Notes-on-Colonizing-the-Universe %})
+4. [Nature Abhors an Infinity]({% post_url 2026-11-14-Nature-Abhors-an-Infinity %})
 
 ## Economics, Society, and AGI
 
