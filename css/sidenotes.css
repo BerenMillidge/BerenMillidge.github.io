@@ -1,0 +1,36 @@
+@media screen and (min-width: 1440px) {
+    .blog-post.sidenotes-active {
+        position: relative;
+        display: flow-root;
+        padding-bottom: var(--sidenote-padding, 0px);
+    }
+
+    .sidenotes-active .footnotes,
+    .sidenotes-active .footnotes > ol {
+        position: static;
+        margin: 0;
+        padding: 0;
+    }
+
+    .sidenotes-active .footnotes > ol > li {
+        position: absolute;
+        left: calc(100% + 45px);
+        width: 260px;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.45;
+        color: #666;
+        overflow-wrap: anywhere;
+        list-style-position: outside;
+        scroll-margin-top: 100px;
+    }
+
+    .sidenotes-active .footnotes p {
+        margin: 0 0 0.75em;
+        line-height: inherit;
+    }
+
+    .sidenotes-active .footnotes p:last-child {
+        margin-bottom: 0;
+    }
+}
