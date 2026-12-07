@@ -32,14 +32,15 @@ The posts are ordered conceptually rather than chronologically.
 8. [Maintaining Alignment During RSI as a Feedback Control Problem]({% post_url 2025-02-05-Maintaining-Alignment-During-RSI-As-A-Feedback-Control-Problem %})
 9. [Do We Want Obedience or Alignment?]({% post_url 2025-08-02-Do-We-Want-Obedience-Or-Alignment %})
 10. [Maximum Entropy Morality, Metaplastic Constitutionalism, and the Dynamic Virtues]({% post_url 2026-08-07-Maximum-Entropy-Morality-Metaplastic-Constitutionalism-And-The-Dynamic-Virtues %})
+11. [Three Phases of Capabilities and Alignment]){% post_url 2026-10-22-Three-Phases-of-Capabilities-and-Alignment %})
 
 ### Post-AGI minds and civilizations
-11. [The Singularity as Cognitive Decoupling]({% post_url 2023-04-10-the-singularity-as-cognitive-decoupling %})
-12. [The Ultimate Limits of Alignment Determine the Shape of the Long Term Future]({% post_url 2022-08-16-Ultimate-limits-alignment %})
-13. [BCIs and the Ecosystem of Modular Minds]({% post_url 2023-04-23-Composable-latent-spaces-BCIs-modular-minds %})
-14. [AI Monotheism vs AI Polytheism]({% post_url 2026-01-07-AI-Monotheism-vs-AI-Polytheism %})
-15. [When Does Competition Lead to Recognizable Values?]({% post_url 2026-01-12-When-Does-Competition-Lead-to-Recognizable-Values %})
-16. [Autarkic Agency Will Likely Migrate Upwards]({% post_url 2026-07-13-Autarkic-Agency-Will-Likely-Migrate-Upwards %})
+12. [The Singularity as Cognitive Decoupling]({% post_url 2023-04-10-the-singularity-as-cognitive-decoupling %})
+13. [The Ultimate Limits of Alignment Determine the Shape of the Long Term Future]({% post_url 2022-08-16-Ultimate-limits-alignment %})
+14. [BCIs and the Ecosystem of Modular Minds]({% post_url 2023-04-23-Composable-latent-spaces-BCIs-modular-minds %})
+15. [AI Monotheism vs AI Polytheism]({% post_url 2026-01-07-AI-Monotheism-vs-AI-Polytheism %})
+16. [When Does Competition Lead to Recognizable Values?]({% post_url 2026-01-12-When-Does-Competition-Lead-to-Recognizable-Values %})
+17. [Autarkic Agency Will Likely Migrate Upwards]({% post_url 2026-07-13-Autarkic-Agency-Will-Likely-Migrate-Upwards %})
 
 ---
 
