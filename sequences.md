@@ -214,6 +214,7 @@ How does the physical and causal geometry of spacetime ultimately shape and cons
 2. [Space Warfare Seems Mostly Defense Dominant]({% post_url 2025-11-22-Space-Warfare-Seems-Mostly-Defense-Dominant %})
 3. [Preliminary Notes on Colonizing the Universe]({% post_url 2026-06-28-Preliminary-Notes-on-Colonizing-the-Universe %})
 4. [Nature Abhors an Infinity]({% post_url 2026-11-14-Nature-Abhors-an-Infinity %})
+5. [A Groundhog Heaven?]({% post_url 2026-12-11-A-Groundhog-Heaven %})
 
 ## Economics, Society, and AGI
 
