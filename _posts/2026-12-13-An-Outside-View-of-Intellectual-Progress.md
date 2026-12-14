@@ -1,6 +1,6 @@
 ---
 layout: post
-title: An outside view of intellectual progress
+title: An Outside View of Intellectual Progress
 ---
 
 There is an intuition I have always had, which comes upon me suddenly sometimes when I am alone and all is very quiet, of just how tiny a drop the sum total of all our knowledge is compared to the vast ocean of what is possible. The scale of the universe, and the scale of the minds that will exist in the future are just utterly absurd if you start to think about it seriously, so much so that it is hard to appreciate viscerally, except in these sudden vertiginous flashes of understanding.
