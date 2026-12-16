@@ -1,0 +1,257 @@
+/* Theme switcher: matches the existing Bootstrap navigation layout. */
+#theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 15px;
+  border: 0;
+  background: transparent;
+  color: #404040;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+}
+#theme-toggle:hover, #theme-toggle:focus {
+  color: #0085a1;
+}
+#theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+#theme-toggle svg {
+  flex: none;
+}
+#theme-toggle .theme-sun,
+html[data-theme="dark"] #theme-toggle .theme-moon {
+  display: none;
+}
+html[data-theme="dark"] #theme-toggle .theme-sun {
+  display: block;
+}
+@media (min-width: 768px) {
+  #theme-toggle {
+    padding: 15px;
+    justify-content: center;
+  }
+  #theme-toggle .theme-toggle-label {
+    display: none;
+  }
+}
+@media print {
+  #theme-toggle { display: none; }
+}
+
+/* Only dark mode gets colour overrides. Keep the original light/print styles. */
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --theme-bg: #181a1b;
+    --theme-surface: #222527;
+    --theme-text: #e2dfda;
+    --theme-muted: #a9adb1;
+    --theme-border: #404549;
+    --theme-link: #81b9f2;
+    --theme-hover: #b9dcff;
+    background-color: var(--theme-bg);
+  }
+  html[data-theme="dark"] body {
+    color: var(--theme-text);
+    background-color: var(--theme-bg);
+  }
+  html[data-theme="dark"] a {
+    color: var(--theme-link);
+  }
+  html[data-theme="dark"] a:hover,
+  html[data-theme="dark"] a:focus {
+    color: var(--theme-hover);
+  }
+  html[data-theme="dark"] .navbar-custom,
+  html[data-theme="dark"] footer {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .navbar-custom .navbar-brand,
+  html[data-theme="dark"] .navbar-custom .nav li a,
+  html[data-theme="dark"] #theme-toggle,
+  html[data-theme="dark"] footer a {
+    color: var(--theme-text);
+  }
+  html[data-theme="dark"] .navbar-custom .navbar-brand:hover,
+  html[data-theme="dark"] .navbar-custom .navbar-brand:focus,
+  html[data-theme="dark"] .navbar-custom .nav li a:hover,
+  html[data-theme="dark"] .navbar-custom .nav li a:focus,
+  html[data-theme="dark"] #theme-toggle:hover,
+  html[data-theme="dark"] #theme-toggle:focus,
+  html[data-theme="dark"] footer a:hover,
+  html[data-theme="dark"] footer a:focus {
+    color: var(--theme-hover);
+  }
+  html[data-theme="dark"] .navbar-default .navbar-collapse,
+  html[data-theme="dark"] .navbar-default .navbar-toggle {
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .navbar-default .navbar-toggle .icon-bar {
+    background-color: var(--theme-text);
+  }
+  html[data-theme="dark"] .navbar-custom .nav .navlinks-container .navlinks-children a {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+  }
+
+  /* Footer social icons: theme both layers of the Font Awesome stack. */
+  html[data-theme="dark"] footer .footer-links a {
+    color: var(--theme-muted);
+  }
+  html[data-theme="dark"] footer .footer-links a:hover,
+  html[data-theme="dark"] footer .footer-links a:focus {
+    color: var(--theme-hover);
+  }
+  html[data-theme="dark"] footer .footer-links .fa-inverse {
+    color: var(--theme-surface);
+  }
+
+  /* Archive page: override its embedded light-mode colours. */
+  html[data-theme="dark"] .archive-page .archive-summary,
+  html[data-theme="dark"] .archive-page .archive-years-label,
+  html[data-theme="dark"] .archive-page .archive-count,
+  html[data-theme="dark"] .archive-page .archive-date {
+    color: var(--theme-muted);
+  }
+  html[data-theme="dark"] .archive-page .archive-year h2 {
+    border-bottom-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .archive-page .archive-item a {
+    color: var(--theme-text);
+  }
+  html[data-theme="dark"] .archive-page .archive-item a:hover,
+  html[data-theme="dark"] .archive-page .archive-item a:focus {
+    color: var(--theme-hover);
+  }
+
+  /* Post previews, metadata, footnotes and sidenotes. */
+  html[data-theme="dark"] .post-preview a {
+    color: var(--theme-text);
+  }
+  html[data-theme="dark"] .post-preview a:hover,
+  html[data-theme="dark"] .post-preview a:focus {
+    color: var(--theme-hover);
+  }
+  html[data-theme="dark"] .post-preview,
+  html[data-theme="dark"] hr,
+  html[data-theme="dark"] blockquote {
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] blockquote,
+  html[data-theme="dark"] .text-muted,
+  html[data-theme="dark"] footer p.text-muted,
+  html[data-theme="dark"] .post-preview .post-meta,
+  html[data-theme="dark"] .post-heading .post-meta,
+  html[data-theme="dark"] .blog-tags,
+  html[data-theme="dark"] #full-tags-list .tag-entry .entry-date,
+  html[data-theme="dark"] .sidenotes-active .footnotes > ol > li {
+    color: var(--theme-muted);
+  }
+  html[data-theme="dark"] .intro-header.big-img .post-heading .post-meta {
+    color: #eee;
+  }
+  html[data-theme="dark"] .header-section.has-img .no-img {
+    background-color: var(--theme-surface);
+    box-shadow: none;
+  }
+  html[data-theme="dark"] .blog-tags a {
+    color: var(--theme-link);
+  }
+  html[data-theme="dark"] .blog-tags a:hover,
+  html[data-theme="dark"] .blog-tags a:focus {
+    background-color: var(--theme-surface);
+    color: var(--theme-hover);
+  }
+  html[data-theme="dark"] .pager li a,
+  html[data-theme="dark"] .btn-default {
+    color: var(--theme-text);
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .pager li a:hover,
+  html[data-theme="dark"] .pager li a:focus,
+  html[data-theme="dark"] .btn-default:hover,
+  html[data-theme="dark"] .btn-default:focus {
+    color: var(--theme-hover);
+    background-color: #303539;
+    border-color: var(--theme-link);
+  }
+
+  /* Markdown tables (keep Rouge line-number tables transparent). */
+  html[data-theme="dark"] table tr {
+    background-color: var(--theme-bg);
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] table tr:nth-child(2n) {
+    background-color: var(--theme-surface);
+  }
+  html[data-theme="dark"] table tr th,
+  html[data-theme="dark"] table tr td {
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .highlight table,
+  html[data-theme="dark"] .highlight tr,
+  html[data-theme="dark"] .highlight tr:nth-child(2n),
+  html[data-theme="dark"] .highlight td {
+    border: none;
+    background: transparent;
+  }
+
+  /* Code blocks and the legacy Pygments/Rouge token palette. */
+  html[data-theme="dark"] pre,
+  html[data-theme="dark"] .highlight {
+    background: var(--theme-surface);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .highlight pre {
+    color: var(--theme-text);
+  }
+  html[data-theme="dark"] .highlight > pre {
+    background-image: none;
+    border-color: var(--theme-border);
+  }
+  html[data-theme="dark"] code,
+  html[data-theme="dark"] kbd {
+    color: #efb5b0;
+    background-color: var(--theme-surface);
+  }
+  html[data-theme="dark"] pre code {
+    color: inherit;
+    background: transparent;
+  }
+  html[data-theme="dark"] .highlight pre.lineno {
+    color: var(--theme-muted);
+    border-right-color: var(--theme-border);
+  }
+  html[data-theme="dark"] .highlight :is(.c, .cm, .cp, .c1, .cs, .gh, .go, .gp, .gu, .w, .bp) { color: #a9adb1; }
+  html[data-theme="dark"] .highlight :is(.k, .kc, .kd, .kp, .kr, .kt, .o, .ow, .nt) { color: #c5a5f3; }
+  html[data-theme="dark"] .highlight :is(.m, .mf, .mh, .mi, .mo, .il, .no) { color: #e7bc84; }
+  html[data-theme="dark"] .highlight :is(.s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss) { color: #a8d49d; }
+  html[data-theme="dark"] .highlight :is(.na, .nb, .nc, .ni, .nf, .nn, .nv, .vc, .vg, .vi) { color: #9bc8ff; }
+  html[data-theme="dark"] .highlight :is(.err, .gr, .gt, .ne) { color: #ffaaaa; }
+  html[data-theme="dark"] .highlight .err { background-color: #4a2529; }
+  html[data-theme="dark"] .highlight :is(.gd, .gd .x) { color: #ffaaaa; background-color: #4a2529; }
+  html[data-theme="dark"] .highlight :is(.gi, .gi .x) { color: #a8d49d; background-color: #223d2b; }
+
+  /* Existing Beautiful Jekyll notification boxes. */
+  html[data-theme="dark"] :is(.box-note, .box-warning, .box-error, .box-success) {
+    border-top-color: var(--theme-border);
+    border-right-color: var(--theme-border);
+    border-bottom-color: var(--theme-border);
+    background-color: var(--theme-surface);
+  }
+  html[data-theme="dark"] .box-warning { background-color: #352e20; }
+  html[data-theme="dark"] .box-error { background-color: #39282a; }
+  html[data-theme="dark"] .box-success { background-color: #24372a; }
+}
