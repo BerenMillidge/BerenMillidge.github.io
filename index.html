@@ -30,9 +30,41 @@ use-site-title: true
       </div>
       {% endif %}
       <div class="post-entry">
-        {{ post.excerpt | strip_html | xml_escape | truncatewords: site.excerpt_length }}
-        {% assign excerpt_word_count = post.excerpt | number_of_words %}
-        {% if post.content != post.excerpt or excerpt_word_count > site.excerpt_length %}
+        {% assign preview_excerpt = post.excerpt %}
+        {% assign skipped_note = false %}
+        {% assign note_prefixes = "authors note:|author note:|epistemic status:|epistemic status |epistemic note:|note:|obligatory disclaimer:|ai usage statement:" | split: "|" %}
+        {% assign paragraphs = post.content | split: '</p>' %}
+
+        {% for paragraph in paragraphs %}
+          {% assign plain = paragraph | strip_html | strip %}
+          {% if plain == empty %}
+            {% if skipped_note %}{% continue %}{% endif %}
+            {% break %}
+          {% endif %}
+
+          {% assign normalized = plain | downcase | remove: "'" | remove: "’" | remove: "&rsquo;" | remove: "&#8217;" | remove: "&#39;" | remove: "&apos;" | remove: "&#x2019;" | remove: "&#x27;" | replace: " :", ":" %}
+          {% assign is_note = false %}
+          {% for prefix in note_prefixes %}
+            {% assign start = normalized | slice: 0, prefix.size %}
+            {% if start == prefix %}
+              {% assign is_note = true %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+
+          {% if is_note %}
+            {% assign skipped_note = true %}
+          {% else %}
+            {% if skipped_note %}
+              {% assign preview_excerpt = paragraph %}
+            {% endif %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+
+        {{ preview_excerpt | strip_html | xml_escape | truncatewords: site.excerpt_length }}
+        {% assign excerpt_word_count = preview_excerpt | number_of_words %}
+        {% if post.content != preview_excerpt or excerpt_word_count > site.excerpt_length %}
           <a href="{{ post.url | relative_url }}" class="post-read-more">[Read&nbsp;More]</a>
         {% endif %}
       </div>
