@@ -33,13 +33,3 @@ More generally, stepping back even further, there are perhaps two principles tha
 [^3]: Obviously if we wait for cosmological periods of time -- i.e millions or billions of years then we begin to lose nontrivial fractions of the lightcone. But this is irrelevant on the timescales likely during the singularity -- i.e. months to years.
 
 [^4]: For fun, we can perhaps interpret this as a kind of meta-corrigibility at the level of a civilization rather than any individual agent. We want our singularitarian civilization *as a whole* to be 'corrigible' in that it can continue to adapt and improve rather than being irretrievably locked in to a particular and potentially mistaken trajectory. 
-
-
-
-
-
-
-
-
-
-// I'm not sure if I should have this as a separate post or just as a broader moral philosophy post. Honestly, it's a basic idea I should probably just make it a short but separate post because it is very important...  otherwise it will be lost inside a big essay. The basic idea is incredibly simple and I can post tis immediately... just like 1k words
