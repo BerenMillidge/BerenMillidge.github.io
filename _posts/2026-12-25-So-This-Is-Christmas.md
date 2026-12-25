@@ -3,9 +3,9 @@ layout: post
 title: So this is Christmas...
 ---
 
-*...And what have we done?*
-*Another year over*
-*And a new one's just begun*
+*...And what have we done?*   
+*Another year over*  
+*And a new one's just begun*  
 
 In just a few short days it will be 2027, the year famously predicted to be the start of the singularity, according to [AI 2027](https://ai-2027.com). While I have my quibbles with various aspects of their scenario, 2027 is the first year I have nontrivial probability on AGI or a self-sustaining RSI loop being achieved. 
 
@@ -21,9 +21,9 @@ Finally, it is worth remembering the Ring was already in existence at the start 
 
 In any case, 2027 will certainly be an interesting year. For everybody out there, my Christmas wish is that together we all face the coming days with more compassion, wisdom, and grace than we otherwise might. 
 
-*A very Merry Christmas*
-*And a happy new year*
-*Let's hope it's a good one*
-*Without any fear*
+*A very Merry Christmas*   
+*And a happy new year*  
+*Let's hope it's a good one*     
+*Without any fear*   
 
 [^1]: Extended Edition of course
